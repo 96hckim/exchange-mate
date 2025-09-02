@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <bytecodeTargetLevel>
+      <module name="ExchangeMate.build-logic.main" target="11" />
+      <module name="ExchangeMate.build-logic.test" target="11" />
+      <module name="ExchangeMate.buildSrc" target="21" />
+      <module name="ExchangeMate.buildSrc.main" target="21" />
+      <module name="ExchangeMate.buildSrc.test" target="21" />
+      <module name="ExchangeMate.model" target="21" />
+      <module name="ExchangeMate.model.main" target="21" />
+      <module name="ExchangeMate.model.test" target="21" />
+    </bytecodeTargetLevel>
+  </component>
+</project>
